@@ -388,6 +388,11 @@ img {
   font-weight: 600;
 }
 
+.menu-item-name .badge {
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
 .showcase-title-row,
 .menu-item-header {
   display: flex;
@@ -457,6 +462,11 @@ img {
   text-align: center;
   background: var(--accent-strong);
   color: rgba(255, 255, 255, 0.86);
+}
+
+.review-card span {
+  display: inline-block;
+  margin-top: 16px;
 }
 
 .info-card hr {

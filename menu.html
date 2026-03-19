@@ -1,234 +1,303 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Notre Menu | Burger &amp; Shaker</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body class="menu-page">
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-title">Burger &amp; Shaker</span>
-        <span class="brand-subtitle">Burgers Gourmets &amp; Cocktails</span>
-      </a>
-      <nav class="main-nav">
-        <a href="index.html">Accueil</a>
-        <a class="active" href="menu.html">Notre Menu</a>
-        <a href="a-propos.html">À Propos</a>
-        <a class="button button-small" href="menu.html">Voir le menu</a>
-      </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burger &amp; Shaker | Notre Menu</title>
+    <meta
+      name="description"
+      content="Consultez le menu Burger &amp; Shaker : burgers gourmets, accompagnements, cocktails et desserts."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="index.html">
+            <span class="brand-title">Burger &amp; Shaker</span>
+            <span class="brand-subtitle">Burgers Gourmets &amp; Cocktails</span>
+          </a>
+          <nav class="main-nav" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a class="active" href="menu.html">Notre Menu</a>
+            <a href="a-propos.html">&Agrave; Propos</a>
+            <a class="btn btn-primary" href="menu.html">Voir le menu</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero hero-menu hero-page">
+          <div class="container hero-content">
+            <h1 class="hero-title">Notre Menu</h1>
+            <p class="hero-subtitle">
+              Decouvrez nos creations gourmandes, preparees avec passion et des
+              ingredients de qualite
+            </p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container menu-category-panel">
+            <div class="section-heading section-heading-left">
+              <h2 class="section-title">Burgers Signature</h2>
+              <p class="section-copy">Nos creations exclusives qui font notre renommee</p>
+            </div>
+            <div class="menu-items">
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Le Signature <span class="badge">Best Seller</span></h3>
+                  <span class="price">16.90&euro;</span>
+                </div>
+                <p class="menu-item-desc">Boeuf Angus, cheddar affine, oignons caramelises, sauce maison, laitue, tomate.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Le Spicy Fire <span class="badge">Epice</span></h3>
+                  <span class="price">17.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Boeuf Angus, pepper jack cheese, jalapenos, sauce chipotle, oignons rouges.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Le Bacon BBQ</h3>
+                  <span class="price">17.90&euro;</span>
+                </div>
+                <p class="menu-item-desc">Boeuf Angus, bacon fume, cheddar, sauce BBQ maison, oignons frits.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Le Vegetarien <span class="badge">Veggie</span></h3>
+                  <span class="price">15.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Galette de legumes et quinoa, fromage de chevre, legumes grilles, pesto.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container menu-category-panel">
+            <div class="section-heading section-heading-left">
+              <h2 class="section-title">Burgers Classiques</h2>
+              <p class="section-copy">Les incontournables, toujours delicieux</p>
+            </div>
+            <div class="menu-items">
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Le Classique</h3>
+                  <span class="price">13.90&euro;</span>
+                </div>
+                <p class="menu-item-desc">Boeuf Angus, cheddar, laitue, tomate, cornichons, sauce burger.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Le Cheeseburger</h3>
+                  <span class="price">14.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Boeuf Angus, double cheddar, oignons, sauce speciale.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Le Chicken</h3>
+                  <span class="price">13.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Poulet pane croustillant, salade, tomate, sauce mayo-miel.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container menu-category-panel">
+            <div class="section-heading section-heading-left">
+              <h2 class="section-title">Accompagnements</h2>
+              <p class="section-copy">Pour completer votre repas</p>
+            </div>
+            <div class="menu-items">
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Frites Maison</h3>
+                  <span class="price">5.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Frites fraiches coupees main, servies avec sauce au choix.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Frites de Patate Douce <span class="badge">Nouveau</span></h3>
+                  <span class="price">6.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Frites de patate douce avec sauce curry-coco.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Onion Rings</h3>
+                  <span class="price">6.00&euro;</span>
+                </div>
+                <p class="menu-item-desc">Rondelles d'oignons panees, sauce ranch.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Salade Cesar</h3>
+                  <span class="price">8.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Salade romaine, parmesan, croutons, sauce cesar maison.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container menu-category-panel">
+            <div class="section-heading section-heading-left">
+              <h2 class="section-title">Cocktails Signature</h2>
+              <p class="section-copy">Nos creations artisanales pour accompagner vos repas</p>
+            </div>
+            <div class="menu-items">
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Sunset Breeze <span class="badge">Maison</span></h3>
+                  <span class="price">10.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Rhum ambre, jus de fruits exotiques, sirop de passion, citron vert.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Spicy Margarita <span class="badge">Epice</span></h3>
+                  <span class="price">11.00&euro;</span>
+                </div>
+                <p class="menu-item-desc">Tequila, triple sec, citron vert, jalapeno, sel pimente.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Berry Mojito</h3>
+                  <span class="price">10.00&euro;</span>
+                </div>
+                <p class="menu-item-desc">Rhum blanc, fruits rouges frais, menthe, citron vert, soda.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Old Fashioned Twist <span class="badge">Premium</span></h3>
+                  <span class="price">12.00&euro;</span>
+                </div>
+                <p class="menu-item-desc">Bourbon premium, bitters artisanaux, sirop d'erable, zeste d'orange.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container menu-category-panel">
+            <div class="section-heading section-heading-left">
+              <h2 class="section-title">Cocktails Sans Alcool</h2>
+              <p class="section-copy">Tout aussi delicieux, sans compromis</p>
+            </div>
+            <div class="menu-items">
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Virgin Mojito</h3>
+                  <span class="price">6.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Menthe fraiche, citron vert, sucre de canne, soda.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Tropical Paradise</h3>
+                  <span class="price">7.00&euro;</span>
+                </div>
+                <p class="menu-item-desc">Jus d'ananas, mangue, fruit de la passion, sirop de coco.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Berry Lemonade</h3>
+                  <span class="price">6.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Citron presse, fruits rouges ecrases, sirop de fraise.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container menu-category-panel">
+            <div class="section-heading section-heading-left">
+              <h2 class="section-title">Desserts</h2>
+              <p class="section-copy">La touche sucree pour terminer en beaute</p>
+            </div>
+            <div class="menu-items">
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Brownie Chocolat <span class="badge">Maison</span></h3>
+                  <span class="price">7.50&euro;</span>
+                </div>
+                <p class="menu-item-desc">Brownie maison, glace vanille, sauce chocolat, eclats de noisettes.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Cheesecake New York</h3>
+                  <span class="price">8.00&euro;</span>
+                </div>
+                <p class="menu-item-desc">Cheesecake cremeux, coulis de fruits rouges.</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-header">
+                  <h3 class="menu-item-name">Cookie Chaud</h3>
+                  <span class="price">7.00&euro;</span>
+                </div>
+                <p class="menu-item-desc">Cookie aux pepites de chocolat servi chaud, glace vanille.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <div class="menu-note">
+          Tous nos burgers sont accompagnes de frites maison. Des options vegetariennes
+          et sans gluten sont disponibles sur demande.
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div>
+            <div class="footer-brand-title">Burger &amp; Shaker</div>
+            <p>Des burgers gourmets et des cocktails creatifs dans une ambiance moderne et conviviale.</p>
+            <div class="socials"><a href="#">f</a><a href="#">◎</a><a href="#">𝕏</a></div>
+          </div>
+          <div>
+            <h3 class="footer-heading">Navigation</h3>
+            <ul class="footer-list">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="menu.html">Notre Menu</a></li>
+              <li><a href="a-propos.html">&Agrave; Propos</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Contact</h3>
+            <ul class="footer-list">
+              <li>42 Rue de la Gourmandise</li>
+              <li>75001 Paris, France</li>
+              <li>+33 1 23 45 67 89</li>
+              <li>contact@burgerandshaker.fr</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Horaires</h3>
+            <ul class="footer-list">
+              <li>Lundi - Jeudi: 11h30 - 23h00</li>
+              <li>Vendredi - Samedi: 11h30 - 01h00</li>
+              <li>Dimanche: 12h00 - 22h00</li>
+            </ul>
+          </div>
+        </div>
+        <div class="container copyright">&copy; 2026 Burger &amp; Shaker. Tous droits reserves.</div>
+      </footer>
     </div>
-  </header>
-
-  <main>
-    <section class="hero hero-menu hero-compact">
-      <div class="hero-overlay"></div>
-      <div class="container hero-content hero-content-compact center">
-        <h1>Notre Menu</h1>
-        <p>Découvrez nos créations gourmandes, préparées avec passion et des ingrédients de qualité</p>
-      </div>
-    </section>
-
-    <section class="section menu-section">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Burgers Signature</h2>
-          <p>Nos créations exclusives qui font notre renommée</p>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card">
-            <div class="menu-head"><h3>Le Signature <span class="tag inline-tag">Best Seller</span></h3><strong>16.90€</strong></div>
-            <p>Bœuf Angus, cheddar affiné, oignons caramélisés, sauce maison, laitue, tomate.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Le Spicy Fire <span class="tag inline-tag tag-hot">Épicé</span></h3><strong>17.50€</strong></div>
-            <p>Bœuf Angus, pepper jack cheese, jalapeños, sauce chipotle, oignons rouges.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Le Bacon BBQ</h3><strong>17.90€</strong></div>
-            <p>Bœuf Angus, bacon fumé, cheddar, sauce BBQ maison, oignons frits.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Le Végétarien <span class="tag inline-tag tag-soft">Veggie</span></h3><strong>15.50€</strong></div>
-            <p>Galette de légumes et quinoa, fromage de chèvre, légumes grillés, pesto.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-panel menu-section">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Burgers Classiques</h2>
-          <p>Les incontournables, toujours délicieux</p>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card">
-            <div class="menu-head"><h3>Le Classique</h3><strong>13.90€</strong></div>
-            <p>Bœuf Angus, cheddar, laitue, tomate, cornichons, sauce burger.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Le Cheeseburger</h3><strong>14.50€</strong></div>
-            <p>Bœuf Angus, double cheddar, oignons, sauce spéciale.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Le Chicken</h3><strong>13.50€</strong></div>
-            <p>Poulet pané croustillant, salade, tomate, sauce mayo-miel.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section menu-section">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Accompagnements</h2>
-          <p>Pour compléter votre repas</p>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card">
-            <div class="menu-head"><h3>Frites Maison</h3><strong>5.50€</strong></div>
-            <p>Frites fraîches coupées main, servies avec sauce au choix.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Frites de Patate Douce <span class="tag inline-tag tag-premium">Nouveau</span></h3><strong>6.50€</strong></div>
-            <p>Frites de patate douce avec sauce curry-coco.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Onion Rings</h3><strong>6.00€</strong></div>
-            <p>Rondelles d’oignons panées, sauce ranch.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Salade César</h3><strong>8.50€</strong></div>
-            <p>Salade romaine, parmesan, croûtons, sauce césar maison.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-panel menu-section">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Cocktails Signature</h2>
-          <p>Nos créations artisanales pour accompagner vos repas</p>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card">
-            <div class="menu-head"><h3>Sunset Breeze <span class="tag inline-tag tag-soft">Maison</span></h3><strong>10.50€</strong></div>
-            <p>Rhum ambré, jus de fruits exotiques, sirop de passion, citron vert.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Spicy Margarita <span class="tag inline-tag tag-hot">Épicé</span></h3><strong>11.00€</strong></div>
-            <p>Tequila, triple sec, citron vert, jalapeño, sel pimenté.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Berry Mojito</h3><strong>10.00€</strong></div>
-            <p>Rhum blanc, fruits rouges frais, menthe, citron vert, soda.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Old Fashioned Twist <span class="tag inline-tag tag-premium">Premium</span></h3><strong>12.00€</strong></div>
-            <p>Bourbon premium, bitters artisanaux, sirop d’érable, zeste d’orange.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section menu-section">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Cocktails Sans Alcool</h2>
-          <p>Tout aussi délicieux, sans compromis</p>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card">
-            <div class="menu-head"><h3>Virgin Mojito</h3><strong>6.50€</strong></div>
-            <p>Menthe fraîche, citron vert, sucre de canne, soda.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Tropical Paradise</h3><strong>7.00€</strong></div>
-            <p>Jus d’ananas, mangue, fruit de la passion, sirop de coco.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Berry Lemonade</h3><strong>6.50€</strong></div>
-            <p>Citron pressé, fruits rouges écrasés, sirop de fraise.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-panel menu-section">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Desserts</h2>
-          <p>La touche sucrée pour terminer en beauté</p>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card">
-            <div class="menu-head"><h3>Brownie Chocolat <span class="tag inline-tag tag-soft">Maison</span></h3><strong>7.50€</strong></div>
-            <p>Brownie maison, glace vanille, sauce chocolat, éclats de noisettes.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Cheesecake New York</h3><strong>8.00€</strong></div>
-            <p>Cheesecake crémeux, coulis de fruits rouges.</p>
-          </article>
-          <article class="menu-card">
-            <div class="menu-head"><h3>Cookie Chaud</h3><strong>7.00€</strong></div>
-            <p>Cookie aux pépites de chocolat servi chaud, glace vanille.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-note">
-      <div class="container center">
-        <p>Tous nos burgers sont accompagnés de frites maison. Des options végétariennes et sans gluten sont disponibles sur demande.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <a class="brand footer-brand" href="index.html">
-          <span class="brand-title">Burger &amp; Shaker</span>
-        </a>
-        <p>Des burgers gourmets et des cocktails créatifs dans une ambiance moderne et conviviale.</p>
-        <div class="social-links">
-          <a href="#" aria-label="Facebook">f</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="Twitter">𝕏</a>
-        </div>
-      </div>
-      <div>
-        <h3>Navigation</h3>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="menu.html">Notre Menu</a></li>
-          <li><a href="a-propos.html">À Propos</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <ul class="footer-contact">
-          <li>42 Rue de la Gourmandise<br>75001 Paris, France</li>
-          <li>+33 1 23 45 67 89</li>
-          <li>contact@burgerandshaker.fr</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Horaires</h3>
-        <ul class="footer-contact">
-          <li>Lundi - Jeudi: 11h30 - 23h00</li>
-          <li>Vendredi - Samedi: 11h30 - 01h00</li>
-          <li>Dimanche: 12h00 - 22h00</li>
-        </ul>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p>© 2026 Burger &amp; Shaker. Tous droits réservés.</p>
-    </div>
-  </footer>
-</body>
+  </body>
 </html>
